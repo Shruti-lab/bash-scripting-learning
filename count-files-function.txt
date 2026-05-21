@@ -1,0 +1,3 @@
+ls -l: This lists all files and directories in long format.
+grep -v '^d': This filters out directories from the list. The ^d matches lines starting with 'd', which indicates directories in the ls -l output. The -v option means to invert the match, so it excludes lines that represent directories.
+wc -l: This counts the number of lines output by the previous command, which corresponds to the number of files.

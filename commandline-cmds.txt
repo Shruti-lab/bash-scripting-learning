@@ -1,0 +1,10 @@
+shruti:Shell-scripting$ ./sleepy.sh &
+[1] 335046
+shruti:Shell-scripting$ ps -f 335046
+UID          PID    PPID  C STIME TTY      STAT   TIME CMD
+shruti    335046  311157  0 12:21 pts/2    S      0:00 /bin/bash ./sleepy.sh
+shruti:Shell-scripting$ ps -ef| grep 335046 | grep -v grep
+shruti    335046  311157  0 12:21 pts/2    00:00:00 /bin/bash ./sleepy.sh
+shruti    335048  335046  0 12:21 pts/2    00:00:00 sleep 90
+shruti:Shell-scripting$ pstree -p 335046
+sleepy.sh(335046)───sleep(335048)

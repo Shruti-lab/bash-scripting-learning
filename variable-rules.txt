@@ -1,0 +1,6 @@
+#! /path/to/interpreter"
+VARIABLE_NAME="Value"
+$VARIABLE_NAME
+${VARIABLE_NAME}
+VARIABLE_NAME=$(command)
+Also VARIABLE_NAME=`command`

@@ -1,0 +1,13 @@
+Escaping wildcard characters in filenames is important when you want to treat them as literal characters rather than as special symbols that can perform pattern matching.
+
+Here’s why you should escape wildcard characters:
+
+Default Functionality: By default, characters like * and ? are interpreted by the shell as wildcards. For example, * matches zero or more characters, and ? matches a single character. If you want to use these characters literally, you'll need to escape them.
+
+Preventing Unintended Matches: When you include wildcard characters in a filename, the shell might interpret your command in ways you did not intend, potentially leading to unexpected results. Escaping ensures that the shell understands you mean the character itself, not a wildcard.
+
+Using the Backslash: To escape a wildcard character, simply place a backslash (\) before it. For example, to match a file named example?, you would search for example\?.
+
+Practical Use Case: If you have files ending with a ? or *, and you want to list them, you should escape those wildcards: for example, ls *\? would display files with a name ending in ?.
+
+Remember, while it's best to avoid naming your files with wildcards to minimize confusion, knowing how to handle them is crucial if you encounter such cases.

@@ -1,0 +1,6 @@
+The course "Bash Scripting and Shell Programming (Linux Command Line" covers the following key areas:
+
+Writing shell scripts for Linux, Mac, and Unix operating systems.
+Automating tasks using shell scripts.
+Creating complex scripts that leverage advanced bash shell features.
+It is suitable for anyone interested in shell scripting or programming, with some knowledge of the command line being helpful but not required.
